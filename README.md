@@ -1,2 +1,2 @@
 # JJJwu
-onlt freshman
+only freshman
